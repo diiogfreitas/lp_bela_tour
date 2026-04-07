@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bela Tour Viagens | Consultoria Premium em Viagens Personalizadas</title>
+  <meta name="description"
+    content="Bela Tour Viagens — sua consultoria especializada em viagens personalizadas em Florianópolis. Passagens aéreas, hotéis, cruzeiros, seguros e muito mais. Atendimento humano e dedicado.">
+  <link rel="icon"
+    href="https://static.wixstatic.com/media/f2b52b_ae2ab6760d10416e94ed87a891a0adcf~mv2.png/v1/fill/w_32,h_32,lg_1,usm_0.66_1.00_0.01/f2b52b_ae2ab6760d10416e94ed87a891a0adcf~mv2.png"
+    type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Sticky Header -->
+  <header id="header" class="header">
+    <div class="header-inner container">
+      <a href="#hero" class="logo" aria-label="Bela Tour Viagens - Página Inicial">
+        <img
+          src="https://static.wixstatic.com/media/f2b52b_ae2ab6760d10416e94ed87a891a0adcf~mv2.png/v1/crop/x_0,y_189,w_1080,h_662/fill/w_208,h_130,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Bela%20Tour%20Ag%C3%AAncia%20de%20Viagens.png"
+          alt="Bela Tour Viagens" width="130" height="80">
+      </a>
+      <nav class="nav-desktop" aria-label="Menu principal">
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contato" class="nav-cta">Solicitar Proposta</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Nav -->
+    <nav class="nav-mobile" id="navMobile" aria-label="Menu mobile">
+      <ul>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre Nós</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contato" class="nav-cta-mobile">Solicitar Proposta</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="hero-slider">
+        <!-- Balonismo Capadócia -->
+        <div class="hero-slide active"
+          style="background-image:url('https://static.wixstatic.com/media/f2b52b_651a23f29077446c8fda2292d7b5acce~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f2b52b_651a23f29077446c8fda2292d7b5acce~mv2.jpg')">
+        </div>
+        <!-- Torre Eiffel -->
+        <div class="hero-slide"
+          style="background-image:url('https://static.wixstatic.com/media/11062b_ddab96fe96d64b2482298bf4c0d72917~mv2.jpeg/v1/fill/w_1920,h_1080,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_ddab96fe96d64b2482298bf4c0d72917~mv2.jpeg')">
+        </div>
+        <!-- Montanha com neve -->
+        <div class="hero-slide"
+          style="background-image:url('https://static.wixstatic.com/media/f2b52b_ce0416855df8446e92a2ef75b9818482~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f2b52b_ce0416855df8446e92a2ef75b9818482~mv2.jpg')">
+        </div>
+        <!-- Cruzeiro / Vista do porto -->
+        <div class="hero-slide"
+          style="background-image:url('https://static.wixstatic.com/media/11062b_c9e68bde14144d85b5b5a55e83cf9c72~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_c9e68bde14144d85b5b5a55e83cf9c72~mv2.jpg')">
+        </div>
+        <!-- Praia / Resort com coqueiros -->
+        <div class="hero-slide"
+          style="background-image:url('https://static.wixstatic.com/media/f2b52b_06107fc12dfc4784bd0fde2dc8c56a3f~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f2b52b_06107fc12dfc4784bd0fde2dc8c56a3f~mv2.jpg')">
+        </div>
+        <!-- Skyline Nova York -->
+        <div class="hero-slide"
+          style="background-image:url('https://static.wixstatic.com/media/f2b52b_1ef3d107c5f34e7099583ce46c2aae3f~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f2b52b_1ef3d107c5f34e7099583ce46c2aae3f~mv2.jpg')">
+        </div>
+      </div>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content container">
+      <span class="hero-badge">Agência de Viagens em Florianópolis</span>
+      <h1 class="hero-title">Sua Próxima Viagem<br><span class="highlight">Começa Aqui</span></h1>
+      <p class="hero-subtitle">Consultoria especializada para transformar cada destino em uma experiência inesquecível.
+        Atendimento personalizado do primeiro contato ao retorno.</p>
+      <div class="hero-ctas">
+        <a href="#contato" class="btn btn-primary" id="heroCta">Solicitar Proposta Personalizada</a>
+        <a href="#servicos" class="btn btn-outline">Conheça Nossos Serviços</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section class="trust-bar">
+    <div class="container trust-bar-inner">
+      <div class="trust-item" data-animate>
+        <span class="trust-number">8+</span>
+        <span class="trust-label">Anos de Experiência</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item" data-animate>
+        <span class="trust-number">2.000+</span>
+        <span class="trust-label">Viagens Realizadas</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item" data-animate>
+        <span class="trust-number">98%</span>
+        <span class="trust-label">Clientes Satisfeitos</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item" data-animate>
+        <span class="trust-number">50+</span>
+        <span class="trust-label">Destinos Atendidos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="servicos" class="services">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-label">Nossos Serviços</span>
+        <h2 class="section-title">Tudo o Que Você Precisa<br>Para Uma Viagem Perfeita</h2>
+        <p class="section-subtitle">Cada detalhe é cuidadosamente planejado para que você viva experiências
+          extraordinárias — com segurança, conforto e economia.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-animate>
+          <div class="service-media">
+            <img src="assets/aviao.jpeg" alt="Avião voando entre nuvens">
+          </div>
+          <div class="service-content">
+            <h3>Passagens Aéreas</h3>
+            <p>Encontramos as melhores rotas e tarifas para destinos nacionais e internacionais, sempre com condições
+              especiais.</p>
+          </div>
+        </div>
+
+        <div class="service-card" data-animate>
+          <div class="service-media">
+            <img src="assets/hoteis.jpeg" alt="Resort de luxo com piscina">
+          </div>
+          <div class="service-content">
+            <h3>Hotéis & Resorts</h3>
+            <p>Seleção curada das melhores hospedagens com tarifas exclusivas negociadas para nossos clientes.</p>
+          </div>
+        </div>
+
+        <div class="service-card" data-animate>
+          <div class="service-media">
+            <img src="assets/cruzeiro.jpeg" alt="Navio cruzeiro em mar alto">
+          </div>
+          <div class="service-content">
+            <h3>Cruzeiros</h3>
+            <p>Explore os mares mais incríveis do mundo com roteiros exclusivos e cabines especialmente selecionadas.
+            </p>
+          </div>
+        </div>
+
+        <div class="service-card" data-animate>
+          <div class="service-media">
+            <img src="assets/segurofamilia.jpeg" alt="Viajante contemplando paisagem">
+          </div>
+          <div class="service-content">
+            <h3>Seguro Viagem</h3>
+            <p>Viaje protegido com coberturas completas para saúde, bagagem e imprevistos, sob medida para seu destino.
+            </p>
+          </div>
+        </div>
+
+        <div class="service-card" data-animate>
+          <div class="service-media">
+            <img src="assets/chip.jpeg" alt="Smartphone com fundo urbano">
+          </div>
+          <div class="service-content">
+            <h3>Chip Internacional</h3>
+            <p>Fique conectado em qualquer lugar do mundo com internet móvel de alta velocidade desde o embarque.</p>
+          </div>
+        </div>
+
+        <div class="service-card" data-animate>
+          <div class="service-media">
+            <img src="assets/carro.jpeg" alt="Carro em estrada panorâmica">
+          </div>
+          <div class="service-content">
+            <h3>Aluguel de Carros</h3>
+            <p>Liberdade para explorar seu destino com veículos selecionados e tarifas competitivas em todo o mundo.</p>
+          </div>
+        </div>
+
+        <div class="service-card" data-animate>
+          <div class="service-media">
+            <img src="assets/ingresso.jpeg" alt="Pessoa com ingressos na Disney">
+          </div>
+          <div class="service-content">
+            <h3>Ingressos & Passeios</h3>
+            <p>Garanta acesso às melhores atrações, tours exclusivos e experiências imperdíveis em cada destino.</p>
+          </div>
+        </div>
+
+        <div class="service-card" data-animate>
+          <div class="service-media">
+            <img src="assets/visto.jpeg" alt="Estátua da Liberdade em Nova York">
+          </div>
+          <div class="service-content">
+            <h3>Assessoria de Visto</h3>
+            <p>Facilitamos todo o processo de visto para que você viaje sem preocupações burocráticas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="services-cta" data-animate>
+        <a href="#contato" class="btn btn-primary">Monte Sua Viagem Personalizada</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="sobre" class="about">
+    <div class="container">
+      <div class="about-header" data-animate>
+        <h2 class="section-title">Quem Somos</h2>
+        <p class="about-subtitle">Apaixonados por transformar viagens em experiências inesquecíveis desde 2016!</p>
+      </div>
+
+      <div class="team-members">
+        <!-- Lucas -->
+        <div class="team-member" data-animate>
+          <div class="team-member-photo">
+            <div class="photo-frame">
+              <img src="https://static.wixstatic.com/media/f2b52b_027f763154fb4a0cbf14fb62e31e10d5~mv2.png"
+                alt="Lucas Virgulino - Especialista em Passagens Aéreas" loading="lazy">
+            </div>
+          </div>
+          <div class="team-member-info">
+            <h3><span class="icon-plane"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path
+                    d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                </svg></span> Lucas Virgulino</h3>
+            <p>Nosso mestre das passagens aéreas! Com cerca de 8 anos de experiência no mundo das viagens, Lucas está
+              sempre em busca das melhores rotas para garantir que você decole sem preocupações. Seja um destino
+              nacional ou internacional, ele encontra o voo ideal pra você.</p>
+          </div>
+        </div>
+
+        <!-- Marcello -->
+        <div class="team-member reverse" data-animate>
+          <div class="team-member-photo">
+            <div class="photo-frame">
+              <img src="https://static.wixstatic.com/media/f2b52b_86632fbdb0574a4bb79fe51ee7e47dbe~mv2.png"
+                alt="Marcello Miranda - Especialista em Cruzeiros" loading="lazy">
+            </div>
+          </div>
+          <div class="team-member-info">
+            <h3><span class="icon-plane"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path
+                    d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                </svg></span> Marcello Miranda</h3>
+            <p>Especialista em Cruzeiros, com 6 anos de experiência. Marcello é quem te leva para os mares mais
+              incríveis! Quando o assunto é viagem de navio, ele está pronto para oferecer as melhores oportunidades e
+              garantir que você embarque em uma aventura inesquecível.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="depoimentos" class="testimonials">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-label section-label--light">Depoimentos</span>
+        <h2 class="section-title section-title--light">O Que Nossos Clientes<br>Dizem Sobre Nós</h2>
+      </div>
+      <div class="testimonials-slider" data-animate>
+        <div class="testimonial-viewport">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 24 24" width="32" height="32">
+                  <path fill="currentColor" d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                </svg>
+              </div>
+              <p class="testimonial-text">Foi maravilhosa! A Bela Tour possui pessoas muito atenciosas. Sempre nos
+                atendendo prontamente. 😍</p>
+              <div class="testimonial-author">
+                <img src="https://static.wixstatic.com/media/f2b52b_7baa7cf56bf04f7082ad20b24eaaf259~mv2.png"
+                  alt="Tatiane Lemos" width="80" height="100" loading="lazy">
+                <div>
+                  <strong>Tatiane Lemos</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 24 24" width="32" height="32">
+                  <path fill="currentColor" d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                </svg>
+              </div>
+              <p class="testimonial-text">Tudo excelente, inclusive resolvendo um problema bem complicado com uma cia.
+                aérea. Seriedade e comprometimento. 👏</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar-placeholder">PN</div>
+                <div>
+                  <strong>Pery Neto</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 24 24" width="32" height="32">
+                  <path fill="currentColor" d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                </svg>
+              </div>
+              <p class="testimonial-text">Empresa de eficiência e dedicação plena, desde o inicio da realização do
+                projeto até o término da viagem sonhada.</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar-placeholder">RN</div>
+                <div>
+                  <strong>Roque Nascimento</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 24 24" width="32" height="32">
+                  <path fill="currentColor" d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                </svg>
+              </div>
+              <p class="testimonial-text">Gostei muito, o pessoal da Bela Tour foi acolhedor e prestativo . Recomendo
+                muito. 👏</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar-placeholder">VP</div>
+                <div>
+                  <strong>Valkiria Picoloto</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 24 24" width="32" height="32">
+                  <path fill="currentColor" d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                </svg>
+              </div>
+              <p class="testimonial-text">A minha experiência com a Bela tur Viagens, sempre q precisei fui atendida com
+                muita agilidade presteza e educação pelo Lucas</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar-placeholder">KD</div>
+                <div>
+                  <strong>Karina Dutra</strong>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 24 24" width="32" height="32">
+                  <path fill="currentColor" d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                </svg>
+              </div>
+              <p class="testimonial-text">A Bela Tour transformou nossa lua de mel em algo mágico! Cada detalhe foi
+                pensado com carinho. Só temos a agradecer! 💕</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar-placeholder">MP</div>
+                <div>
+                  <strong>Marina Pereira</strong>
+                  <span>Lua de mel em Cancún</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="testimonial-btn testimonial-prev" id="testimonialPrev" aria-label="Depoimento anterior">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M15 18L9 12L15 6" />
+            </svg>
+          </button>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+          <button class="testimonial-btn testimonial-next" id="testimonialNext" aria-label="Próximo depoimento">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 18L15 12L9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Differentials Section -->
+  <section class="differentials">
+    <div class="container">
+      <div class="diff-grid" data-animate>
+        <div class="diff-item">
+          <div class="diff-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path
+                d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" />
+              <path d="M8 12L11 15L16 9" />
+            </svg>
+          </div>
+          <h3>Atendimento Personalizado</h3>
+          <p>Cada viagem é planejada sob medida para suas preferências e necessidades.</p>
+        </div>
+        <div class="diff-item">
+          <div class="diff-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path
+                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+            </svg>
+          </div>
+          <h3>Tarifas Exclusivas</h3>
+          <p>Acesso a condições especiais e melhores preços negociados para nossos clientes.</p>
+        </div>
+        <div class="diff-item">
+          <div class="diff-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M17 21V19C17 16.7909 15.2091 15 13 15H5C2.79086 15 1 16.7909 1 19V21" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21V19C22.9986 17.1771 21.765 15.5857 20 15.13" />
+              <path
+                d="M16 3.13C17.7699 3.58317 19.0078 5.17799 19.0078 7.005C19.0078 8.83201 17.7699 10.4268 16 10.88" />
+            </svg>
+          </div>
+          <h3>Suporte em Toda Jornada</h3>
+          <p>Acompanhamento antes, durante e depois da viagem. Você nunca está sozinho.</p>
+        </div>
+        <div class="diff-item">
+          <div class="diff-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M12 22S20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" />
+            </svg>
+          </div>
+          <h3>Segurança Garantida</h3>
+          <p>Agência credenciada com parceiros confiáveis no Brasil e no exterior.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="faq-layout">
+        <div class="faq-header" data-animate>
+          <span class="section-label">Dúvidas Frequentes</span>
+          <h2 class="section-title">Tudo o Que Você<br>Precisa Saber</h2>
+          <p class="faq-intro">Reunimos as perguntas mais comuns dos nossos clientes. Se precisar de mais informações,
+            estamos a um clique de distância.</p>
+        </div>
+        <div class="faq-list" data-animate>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Como posso entrar em contato para mais informações ou para reservar?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M6 9L12 15L18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Você pode nos contatar pelo formulário de contato no site, via WhatsApp ou telefone. Estamos sempre à
+                disposição para ajudar a planejar sua viagem dos sonhos!</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Posso parcelar a compra de passagens aéreas?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M6 9L12 15L18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Sim, oferecemos opções de parcelamento para facilitar o pagamento das suas passagens. Consulte-nos para
+                mais informações sobre condições e formas de pagamento.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Por que devo contratar um seguro viagem?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M6 9L12 15L18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>O seguro viagem é essencial para garantir sua tranquilidade em caso de imprevistos como problemas de
+                saúde, extravio de bagagem ou cancelamento de voos. Oferecemos planos personalizados para suas
+                necessidades.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Como funciona o CHIP internacional de internet?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M6 9L12 15L18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Oferecemos chips internacionais que funcionam em diversos países. Basta inserir no seu celular e ter
+                internet disponível desde o momento do embarque, sem se preocupar com roaming.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>A Bela Tour atende viagens corporativas?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M6 9L12 15L18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Sim! Atendemos tanto viagens de lazer quanto corporativas, com condições especiais e organização
+                completa para empresas e grupos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA Section -->
+  <section id="contato" class="contact">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-info" data-animate>
+          <span class="section-label section-label--light">Fale Conosco</span>
+          <h2 class="section-title section-title--light">Pronto Para Sua<br>Próxima Aventura?</h2>
+          <p class="contact-text">Preencha o formulário e nossa equipe entrará em contato em até 24 horas com uma
+            proposta personalizada para a viagem dos seus sonhos.</p>
+          <div class="contact-channels">
+            <a href="https://wa.me/5548999999999" target="_blank" rel="noopener noreferrer" class="contact-channel">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>Atendimento rápido</span>
+              </div>
+            </a>
+            <a href="mailto:contato@belatourviagens.com.br" class="contact-channel">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path
+                  d="M22 7L13.03 12.7C12.7213 12.8934 12.3643 12.9965 12 12.9965C11.6357 12.9965 11.2787 12.8934 10.97 12.7L2 7" />
+              </svg>
+              <div>
+                <strong>E-mail</strong>
+                <span>contato@belatourviagens.com.br</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper" data-animate>
+          <form class="contact-form" id="contactForm">
+            <h3>Solicite Sua Proposta</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="telefone">Telefone / WhatsApp</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+              </div>
+              <div class="form-group">
+                <label for="destino">Destino desejado</label>
+                <input type="text" id="destino" name="destino" placeholder="Para onde deseja viajar?">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Conte-nos mais sobre sua viagem</label>
+              <textarea id="mensagem" name="mensagem" rows="4"
+                placeholder="Datas, número de viajantes, preferências..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Enviar Solicitação</button>
+            <p class="form-note">Responderemos em até 24 horas úteis.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp Community Banner -->
+  <section class="community-banner">
+    <div class="container">
+      <div class="community-inner" data-animate>
+        <div class="community-content">
+          <h3>Junte-se à Nossa Comunidade de Viajantes</h3>
+          <p>Entre no nosso grupo do WhatsApp e receba ofertas exclusivas, dicas de destinos e promoções imperdíveis em
+            primeira mão. 🧳</p>
+        </div>
+        <a href="https://bit.ly/4dqA2ye" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Entrar no Grupo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img
+            src="https://static.wixstatic.com/media/f2b52b_ae2ab6760d10416e94ed87a891a0adcf~mv2.png/v1/crop/x_0,y_189,w_1080,h_662/fill/w_208,h_130,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Bela%20Tour%20Ag%C3%AAncia%20de%20Viagens.png"
+            alt="Bela Tour Viagens" width="140" height="86" loading="lazy">
+          <p>Transformando sonhos de viagem em experiências inesquecíveis desde 2016.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#sobre">Sobre Nós</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Passagens Aéreas</a></li>
+            <li><a href="#servicos">Hotéis & Resorts</a></li>
+            <li><a href="#servicos">Cruzeiros</a></li>
+            <li><a href="#servicos">Seguro Viagem</a></li>
+            <li><a href="#servicos">Aluguel de Carros</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contato</h4>
+          <p>Florianópolis, SC — Brasil</p>
+          <p>contato@belatourviagens.com.br</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/belatourviagens" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/belatourviagens" target="_blank" rel="noopener noreferrer"
+              aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Bela Tour Viagens. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/5548999999999" target="_blank" rel="noopener noreferrer" class="whatsapp-float"
+    id="whatsappFloat" aria-label="Fale conosco pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+    <span class="whatsapp-tooltip">Fale conosco</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
